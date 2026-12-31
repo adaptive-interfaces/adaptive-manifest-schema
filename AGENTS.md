@@ -35,7 +35,7 @@ If shell-specific commands are unavoidable, provide both:
 
 ```shell
 uv self update
-uv sync --extra dev --extra docs --upgrade
+uv sync --upgrade
 
 uvx pre-commit install
 ```

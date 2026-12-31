@@ -1,6 +1,6 @@
 """src/adaptive_manifest_schema/cli.py.
 
-Command-line interface for adaptive-manifest-schema.
+Command-line interface.
 Pure dispatcher; owns argument parsing only.
 All logic lives in commands/.
 

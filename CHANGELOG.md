@@ -125,7 +125,7 @@ Follow these steps exactly when creating a new release.
 
 1.1. `manifest-schema.toml` - update `version` when schema semantics or validator contract changes
 1.2. `CITATION.cff` - update `version` and `date-released`
-1.3. `CHANGELOG.md` - add `## [X.Y.Z] - YYYY-MM-DD`, move entries from `[Unreleased]`, update links
+1.3. CHANGELOG.md: add section, move unreleased entries, update links
 
 ### Task 2. Sync Version and Validate
 

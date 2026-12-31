@@ -1,5 +1,7 @@
 # adaptive-manifest-schema
 
+Archived December 2026. No longer maintained.
+
 [![Adaptive Interfaces](https://img.shields.io/badge/adaptive--interfaces-schema-blue?logo=github)](https://github.com/adaptive-interfaces)
 [![PyPI](https://img.shields.io/pypi/v/adaptive-manifest-schema?logo=pypi&label=pypi)](https://pypi.org/project/adaptive-manifest-schema/)
 [![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://adaptive-interfaces.github.io/adaptive-manifest-schema/)
@@ -94,10 +96,12 @@ code .
 ### In a VS Code terminal
 
 ```shell
-# uv cache clean # if corrupted
+# reset uv cache only after suspected cache corruption or strange dependency errors
+# uv cache clean
+
 uv self update
 uv python pin 3.15
-uv sync --extra dev --extra docs --upgrade
+uv sync --upgrade
 
 uvx pre-commit install
 
@@ -157,4 +161,4 @@ Read these files in order before generating any artifact:
 
 ## License
 
-MIT © 2026 [Adaptive Interfaces](https://github.com/adaptive-interfaces)
+MIT 2026 [Adaptive Interfaces](https://github.com/adaptive-interfaces)

@@ -40,12 +40,6 @@ This file defines collaboration behavior for AI agents working in this repositor
 
 Avoid phrases that assume authority over the user's process, including:
 
-- "Go ahead"
-- "Feel free"
-- "Don't forget"
-- "Make sure"
-- "Remember to"
-- "Otherwise"
 - "Ship it"
 
 ## 6. Patch Discipline
