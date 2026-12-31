@@ -138,7 +138,7 @@ jobs:
       # === CHECKS (after build, may modify working tree) ===
 
       - name: C1) Sync to install all dependencies
-        run: uv sync --extra dev --extra docs --upgrade
+        run: uv sync --frozen
 
       - name: C2) Ruff format (check only)
         run: uv run ruff format --check .
